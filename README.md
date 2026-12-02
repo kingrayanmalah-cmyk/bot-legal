@@ -1,0 +1,2 @@
+# bot-legal
+Ruls
